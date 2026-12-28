@@ -2,51 +2,34 @@
 
 # Luca Piccinotti
 
-### COO | CTO & Growth Marketer, full stack #MarTech | Advisor
+COO · CTO · Growth Marketer
 
-MarTech since 2011. I work at the intersection of SaaS, Big Data, AI and Web3,<br>
-building growth systems where product, data and automation meet.
+MarTech since 2011. Building growth systems where product, data and AI meet.
 
 <br>
 
-![MarTech since 2011](https://img.shields.io/badge/MarTech-since_2011-0B1220?style=for-the-badge)
-![SaaS](https://img.shields.io/badge/SaaS-2563EB?style=for-the-badge)
-![Big Data](https://img.shields.io/badge/Big_Data-0EA5E9?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI-7C3AED?style=for-the-badge)
-![Web3](https://img.shields.io/badge/Web3-111827?style=for-the-badge)
+[![Website](https://img.shields.io/badge/lucapiccinotti.it-000000?style=flat-square)](https://lucapiccinotti.it)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucapiccinotti/)
+[![DEV](https://img.shields.io/badge/DEV-000000?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/lucapiccinotti)
+[![Product Hunt](https://img.shields.io/badge/Product_Hunt-000000?style=flat-square&logo=producthunt&logoColor=white)](https://www.producthunt.com/@lucapiccinotti)
 
 </div>
 
 ---
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
+### Now building
 
-### Studio Piccinotti
+**Best MCP** — Directory of 70,000+ MCP servers, itself a remote MCP server.
+[bestmcp.it](https://bestmcp.it) · [bestmcp.it/mcp](https://bestmcp.it/mcp)
 
-CEO-CTO since 2011
+### Focus
 
-[studiopiccinotti.it](https://studiopiccinotti.it)
+`SaaS` `Big Data` `AI` `Web3` `MarTech` `Automation`
 
-</td>
-    <td align="center" width="50%">
+### Recognition
 
-### G2 ICON
+G2 ICON since 2024. Advisor on SaaS, growth and automation.
 
-Since 2024
+### Stack
 
-</td>
-  </tr>
-</table>
-
----
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucapiccinotti/)
-[![Website](https://img.shields.io/badge/lucapiccinotti.it-0B1220?style=for-the-badge)](https://lucapiccinotti.it)
-[![Studio Piccinotti](https://img.shields.io/badge/studiopiccinotti.it-2563EB?style=for-the-badge)](https://studiopiccinotti.it)
-[![Product Hunt](https://img.shields.io/badge/Product_Hunt-DA552F?style=for-the-badge&logo=producthunt&logoColor=white)](https://www.producthunt.com/@lucapiccinotti)
-
-</div>
+`TypeScript` `JavaScript` `Python` `Node.js` `Next.js` `React` `AWS` `GCP` `Docker` `Postgres` `Redis` `GitHub Actions`
