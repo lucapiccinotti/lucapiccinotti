@@ -19,7 +19,7 @@ MarTech since 2011. Building growth systems where product, data and AI meet.
 
 ### Now building
 
-**Best MCP** — Directory of 70,000+ MCP servers, itself a remote MCP server.
+**Best MCP** — Directory of 80,000+ MCP servers, itself a remote MCP server.
 [bestmcp.it](https://bestmcp.it) · [bestmcp.it/mcp](https://bestmcp.it/mcp)
 
 ### Focus
